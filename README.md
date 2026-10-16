@@ -18,5 +18,6 @@ Formulasi masalah dalam penelitian ini berfokus pada perancangan prototipe DTN L
 2. Analisis tingkat akurasi nilai kelembaban yang dihasilkan oleh sistem DTN LoRa menggunakan algoritma Epidemic Routing dilakukan dengan membandingkan nilai akurasi kelembaban yang diperoleh dari sensor dengan nilai kelembaban yang digunakan sebagai acuan. Perbandingan tersebut dilakukan untuk mengetahui tingkat kesesuaian hasil dari pengukuran kelembaban sehingga dapat diketahui kemampuan sistem dalam menghasilkan data kelembaban yang sesuai
 3. Menganalisis akurasi sensor kelembaban pada sistem DTN LoRa di lahan pertanian dengan menggunakan metode Mean Absolute Error (MAE). analisis ini dilakukan dengan membandingkan hasil pengukuran sensor kelembaban yang dihasilkan oleh sistem dengan nilai kelembaban yang digunakan sebagai acuan untuk mengetahui rata - rata kesalahan pengukuran sensor tersebut.
 
-# Dataset Rencana Riset 
+# Metode Penelitian 
+
 
