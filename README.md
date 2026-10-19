@@ -24,3 +24,6 @@ Formulasi masalah dalam penelitian ini berfokus pada perancangan prototipe DTN L
   Pemilihan metode eksperimental rekayasa digunakan karena penelitian ini akan berfokus pada pengujian terhadap node sumber secara langsung serta menganalisis kinerja pengiriman data da pengukuran kelembaban. Dengan metode ini penelitian diharapkan dapat memberikan hasil analisis latensi pengiriman data menggunakan DTN LoRa dengan algoritma epidemic routing dan juga akurasi sensor kelembaban menggunakan MAE pada lahan pertanian.
 
 
+
+
+
