@@ -1,4 +1,7 @@
-# ANALISIS LATENSI DAN AKURASI SENSOR KELEMBAPAN BERBASIS DTN LORA PADA LAHAN PERTANIAN. 
+**PROPOSAL PENELITIAN**
+# Perbandingan Kinerja Algoritma Decision Tree dan Random Forest dalam Klasifikasi Status Pengairan Menggunakan Data Kelembaban Tanah dan Lingkungan. 
+
+1. LATAR BELAKANG 
 Perkembangan teknologi Internet of Things (IoT) mendorong penerapan sistem pemantauan kelembaban tanah di bidang pertanian untuk mendukung pengelolaan irigasi dan pemantauan kondisi tanaman. Teknologi LoRa (Long Range) memiliki jangkauan komunikasi yang luas dan konsumsi daya relatif rendah, tetapi jarak dan kondisi lingkungan dapat memengaruhi keberhasilan pengiriman data. Untuk mengatasi konektivitas yang tidak stabil, Delay Tolerant Network (DTN) dengan mekanisme store and forward dapat digunakan agar data disimpan sementara dan diteruskan ketika koneksi tersedia. Salah satu algoritma routing yang dapat diterapkan adalah Epidemic Routing, yang menyebarkan salinan data ke node lain untuk meningkatkan peluang data mencapai tujuan.
 Berdasarkan permasalahan tersebut, penelitian ini berfokus pada analisis latensi komunikasi dan akurasi sensor kelembaban tanah berbasis DTN LoRa dengan algoritma Epidemic Routing. Latensi digunakan untuk mengukur waktu yang dibutuhkan data mencapai tujuan, sedangkan akurasi digunakan untuk menilai kesesuaian hasil pengukuran sensor terhadap nilai acuan. Penelitian ini dilakukan melalui pengujian berbasis prototipe untuk mengetahui kinerja pengiriman data dan kesesuaian hasil pengukuran kelembaban tanah dalam mendukung sistem pemantauan pertanian.
 
