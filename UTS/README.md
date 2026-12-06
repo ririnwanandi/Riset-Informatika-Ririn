@@ -26,6 +26,12 @@ Penelitian ini menggunakan pendekatan kuantitatif dengan metode eksperimen untuk
 Tahapan penelitian meliputi pengumpulan dan eksplorasi dataset, prapemrosesan data, pembagian dataset secara kronologis dengan rasio 80:20, pelatihan kedua algoritma, serta pengujian menggunakan data pengujian. Selanjutnya, kinerja model dibandingkan berdasarkan metrik Accuracy, *Precision*, *Recall*, dan *F1-Score*. Analisis *confusion matrix* digunakan untuk melihat hasil klasifikasi, sedangkan *feature importance* digunakan untuk mengetahui kontribusi relatif setiap atribut terhadap proses klasifikasi.
 
 
+# Research Gap
 
+## Penelitian Terdahulu
 
-
+| No. | Peneliti (Tahun) | Fokus Penelitian | Research Gap |
+|---|---|---|---|
+| 1 | Challa et al. (2024) [8] | Prediksi kelembaban tanah menggunakan beberapa algoritma Machine Learning. | Berfokus pada prediksi kelembaban tanah, sedangkan penelitian ini berfokus pada klasifikasi status pengairan ON/OFF. |
+| 2 | Roy et al. (2024) [12] | Sistem irigasi cerdas menggunakan kombinasi Decision Tree dan Random Forest. | Menggunakan pendekatan gabungan, sedangkan penelitian ini membandingkan kedua algoritma secara terpisah. |
+| 3 | Jawad et al. (2025) [15] | Pengurangan pemborosan air menggunakan metode Hybrid ANN. | Menggunakan pendekatan ANN, sedangkan penelitian ini menggunakan Decision Tree dan Random Forest untuk klasifikasi pengairan. |
